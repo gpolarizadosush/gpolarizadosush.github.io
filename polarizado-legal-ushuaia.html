@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¿Es legal polarizar el auto en Ushuaia? · G Polarizados</title>
+<meta name="description" content="Qué permite la ordenanza de Ushuaia: lámina B35 en laterales y luneta, franja de 15 cm en el parabrisas y constancia firmada para la Municipalidad.">
+<meta name="theme-color" content="#8e2a2e">
+<link rel="canonical" href="https://gpolarizadosush.github.io/polarizado-legal-ushuaia.html">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Versión B, "el cartel del taller": la portada es un campo rojo como el logo, con letra slab
+   parecida a la de "POLARIZADOS". Después, el antes/después a lo ancho, en pares.
+   Fondo piedra clara, tinta casi negra, rojo solo en portada y cierre. */
+:root{
+  --rojo:#8e2a2e;
+  --rojo-2:#7a2226;
+  --on-rojo:#fff7f4;
+  --piedra:#efeeeb;
+  --piedra-2:#e2e0dc;
+  --tinta:#141517;
+  --tinta-2:#4a4c50;
+  --oscuro:#1a1c1f;
+  --on-oscuro:#f0efed;
+  --on-oscuro-2:#b3b1ad;
+  --wa:#157a40;
+  --wa-2:#10632f;
+  --slab:"Zilla Slab",Rockwell,"Roboto Slab",Georgia,serif;
+  --sans:"Source Sans 3",system-ui,sans-serif;
+  --s-small:.9rem;
+  --s-body:1.125rem;
+  --s-lead:clamp(1.25rem,1.1rem + .5vw,1.5rem);
+  --s-head:clamp(2.2rem,1.5rem + 3vw,3.8rem);
+  --s-display:clamp(3rem,1.3rem + 7vw,7rem);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--piedra:#1d1e21;--piedra-2:#28292d;--tinta:#efeeeb;--tinta-2:#b3b1ad;color-scheme:dark}
+}
+:root[data-theme="dark"]{--piedra:#1d1e21;--piedra-2:#28292d;--tinta:#efeeeb;--tinta-2:#b3b1ad;color-scheme:dark}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--piedra);color:var(--tinta);font-family:var(--sans);font-size:var(--s-body);line-height:1.55;-webkit-tap-highlight-color:transparent}
+a,button,summary,input{touch-action:manipulation}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--slab);font-weight:700;line-height:1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:var(--s-display)}
+h2{font-size:var(--s-head)}
+p{margin:0}
+.lead{font-size:var(--s-lead);line-height:1.4;max-width:30em;margin-top:16px}
+section{padding:88px 0}
+section[id]{scroll-margin-top:16px}
+.saltar{position:absolute;left:12px;top:-60px;background:#fff;color:#000;padding:8px 12px;z-index:20;border-radius:4px}
+.saltar:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:700;font-size:var(--s-body);text-decoration:none;padding:15px 24px;border-radius:999px;min-height:54px;transition:background-color .15s,color .15s}
+.btn svg{width:22px;height:22px;flex:none}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-wa:hover{background:var(--wa-2)}
+.btn-claro{background:var(--on-rojo);color:var(--rojo)}
+.btn-claro:hover{background:#fff}
+.btn-sec{background:var(--piedra-2);color:var(--tinta)}
+.btn-sec:hover{background:var(--tinta);color:var(--piedra)}
+
+/* portada roja */
+.portada{background:var(--rojo);color:var(--on-rojo);padding:28px 0 72px}
+.portada .barra{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:56px}
+.portada .barra img{width:84px;height:84px;border-radius:50%;border:3px solid var(--on-rojo)}
+.portada .barra a.tel{font-weight:700;text-decoration:none;font-size:var(--s-small);opacity:.9;white-space:nowrap}
+.portada .cols{display:grid;gap:40px}
+.portada .foto{display:none}
+.portada .foto img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+@media(min-width:900px){.portada .cols{grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);align-items:center;gap:72px}.portada .foto{display:block}}
+.portada .lead{color:#f6dcd6}
+.portada .accion{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.portada .datos{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:36px;font-size:var(--s-small);color:#f6dcd6}
+.portada .datos b{color:var(--on-rojo)}
+@media(min-width:900px){.portada{padding:32px 0 104px}.portada .barra{margin-bottom:80px}}
+
+/* antes y después a lo ancho */
+.ad h2{max-width:14ch}
+.pares{display:grid;gap:28px;margin-top:40px}
+@media(min-width:800px){.pares{grid-template-columns:1fr 1fr;gap:24px}}
+.pares figcaption{margin-top:10px;color:var(--tinta-2)}
+.comparador{position:relative;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:10px;user-select:none;-webkit-user-select:none;touch-action:pan-y;background:#000;--pos:50%;cursor:ew-resize}
+.comparador img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.comparador .despues{clip-path:inset(0 0 0 var(--pos))}
+.comparador .linea{position:absolute;top:0;bottom:0;left:var(--pos);width:3px;margin-left:-1.5px;background:var(--on-rojo);pointer-events:none}
+.comparador .tirador{position:absolute;top:50%;left:var(--pos);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--rojo);color:#fff;border:3px solid var(--on-rojo);display:grid;place-items:center;pointer-events:none}
+.comparador .tirador svg{width:24px;height:24px}
+.comparador input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;pointer-events:none}
+.comparador .et{position:absolute;top:14px;font-weight:700;font-size:var(--s-small);background:var(--on-rojo);color:var(--rojo);padding:3px 12px;border-radius:999px;pointer-events:none}
+.comparador .et.a{left:14px}.comparador .et.d{right:14px}
+.comparador:focus-within .tirador{outline:3px solid #e9b949;outline-offset:3px}
+@media(max-width:799px){.pares .comparador{border-radius:0;margin-left:calc(-1 * max(20px,env(safe-area-inset-left,0px)));width:calc(100% + 2 * max(20px,env(safe-area-inset-left,0px)))}}
+
+/* tira de fotos */
+.tira{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:40px}
+.tira figure{margin:0}
+@media(max-width:899px){.tira figure:last-child{display:none}}
+.tira img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px}
+.tira figcaption{margin-top:8px;font-size:var(--s-small);color:var(--tinta-2)}
+@media(min-width:900px){.tira{grid-template-columns:repeat(5,1fr)}}
+
+/* servicios */
+.servicios{background:var(--piedra-2)}
+.servicios ul{list-style:none;padding:0;margin:40px 0 0;display:grid;gap:32px}
+@media(min-width:700px){.servicios ul{grid-template-columns:1fr 1fr;gap:40px 48px}}
+@media(min-width:1000px){.servicios ul{grid-template-columns:repeat(3,1fr)}}
+.servicios h3{font-size:var(--s-lead);font-size:clamp(1.4rem,1.2rem + .8vw,1.9rem)}
+.servicios li p{margin-top:6px}
+
+/* dónde estamos: banda oscura */
+.donde{background:var(--oscuro);color:var(--on-oscuro)}
+.donde .wrap{display:grid;gap:40px}
+.donde .dir{font-family:var(--slab);font-weight:700;font-size:clamp(1.8rem,1.3rem + 2vw,3rem);line-height:1.05;margin-top:20px}
+.donde dl{display:grid;grid-template-columns:auto 1fr;gap:10px 24px;margin:28px 0 0}
+.donde dt{color:var(--on-oscuro-2)}
+.donde dd{margin:0;font-weight:600}
+.donde .accion{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.donde .btn-sec{background:#2b2e32;color:var(--on-oscuro)}
+.donde .btn-sec:hover{background:var(--on-oscuro);color:var(--oscuro)}
+.donde img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px}
+@media(min-width:900px){.donde .wrap{grid-template-columns:1.1fr .9fr;align-items:center;gap:80px}}
+
+/* reseñas + preguntas */
+.faq .wrap{display:grid;gap:72px}
+@media(min-width:900px){.faq .wrap{grid-template-columns:.8fr 1.2fr;gap:80px;align-items:start}}
+.nota{font-family:var(--slab);font-weight:700;font-size:var(--s-display);line-height:1}
+.nota small{display:block;font-family:var(--sans);font-weight:600;font-size:var(--s-lead);margin-top:8px}
+.faq .botones{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.preguntas{display:grid;gap:10px;margin-top:28px}
+details{background:var(--piedra-2);border-radius:10px;padding:18px 22px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--rojo)}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;max-width:40em}
+
+/* cierre rojo */
+.cierre{background:var(--rojo);color:var(--on-rojo);text-align:center}
+.cierre img{width:104px;height:104px;border-radius:50%;margin:0 auto 24px;border:3px solid var(--on-rojo)}
+.cierre .lead{margin:16px auto 32px;color:#f6dcd6}
+footer{background:var(--rojo-2);color:#f6dcd6;font-size:var(--s-small);padding:22px 0 104px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:var(--on-rojo)}
+
+.fijo{position:fixed;left:0;right:0;bottom:0;z-index:10;padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--piedra)}
+.fijo .btn{width:100%}
+@media(min-width:900px){.fijo{display:none}footer{padding-bottom:22px}}
+
+a:focus-visible,summary:focus-visible{outline:3px solid #e9b949;outline-offset:2px}
+
+.nota-legal{max-width:42em}
+.nota-legal h2{font-size:clamp(1.6rem,1.2rem + 1.5vw,2.2rem);margin:48px 0 12px}
+.nota-legal p,.nota-legal li{margin-top:10px}
+.nota-legal ul{padding-left:1.2em}
+.corta{background:var(--piedra-2);border-left:6px solid var(--rojo);border-radius:10px;padding:20px 24px;margin-top:32px;font-size:var(--s-lead);line-height:1.4}
+.portada.chica{padding-bottom:56px}
+.portada.chica .barra{margin-bottom:40px}
+.portada.chica h1{font-size:var(--s-head)}
+</style>
+</head>
+<body>
+<header class="portada chica">
+  <div class="wrap">
+    <div class="barra">
+      <a href="./"><img src="img/logo-512.png" alt="G Polarizados, volver al inicio" width="84" height="84"></a>
+      <a class="tel" href="https://wa.me/5492901409456?text=Hola%21%20Quiero%20pedir%20turno%20para%20polarizar.%20Mi%20veh%C3%ADculo%20es%3A%20">WhatsApp 2901 40-9456</a>
+    </div>
+    <h1>¿Es legal polarizar el auto en Ushuaia?</h1>
+    <p class="lead">Sí, con la lámina que pide la Municipalidad. Te contamos qué se puede, qué no y qué papel te llevás del taller.</p>
+  </div>
+</header>
+<main>
+<section>
+  <div class="wrap nota-legal">
+    <p class="corta"><b>En corto:</b> en Ushuaia podés polarizar los vidrios de los costados y la luneta con lámina tipo B35, y una franja de hasta 15 cm arriba del parabrisas. Nosotros te damos la constancia firmada para presentar en la Municipalidad.</p>
+
+    <h2>¿Qué vidrios se pueden polarizar?</h2>
+    <ul>
+      <li><b>Vidrios de los costados:</b> sí, completos.</li>
+      <li><b>Luneta (vidrio de atrás):</b> sí, completa.</li>
+      <li><b>Parabrisas:</b> solo una franja de hasta 15 cm en la parte de arriba. El resto del parabrisas va sin lámina.</li>
+    </ul>
+
+    <h2>¿Qué lámina se usa?</h2>
+    <p>La ordenanza municipal 2484 de Ushuaia pide lámina tipo <b>B35</b>. Deja pasar alrededor del 38&nbsp;% de la luz y frena casi todo el rayo UV.</p>
+
+    <h2>¿Qué papel me dan?</h2>
+    <p>Cuando terminamos te entregamos una <b>constancia firmada</b> con los datos del vehículo, la patente y la lámina que colocamos. Con esa constancia hacés el trámite en la Municipalidad.</p>
+
+    <h2>¿Y si viajo seguido fuera de Ushuaia?</h2>
+    <p>Cada ciudad tiene su norma y en ruta rige la ley nacional. Si vas a usar mucho el auto afuera, contanos antes y vemos juntos qué te conviene.</p>
+
+    <h2>¿Cuánto tarda?</h2>
+    <p>Un auto lleva alrededor de dos horas. Camionetas grandes y utilitarios pueden llevar más.</p>
+
+    <p style="margin-top:40px"><a class="btn btn-wa" href="https://wa.me/5492901409456?text=Hola%21%20Quiero%20pedir%20turno%20para%20polarizar.%20Mi%20veh%C3%ADculo%20es%3A%20">Consultanos por WhatsApp</a></p>
+    <p style="margin-top:24px"><a href="./">← Volver a G Polarizados</a></p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span><span translate="no">G Polarizados</span>, Juana Genoveva Fadul 431, Ushuaia, Tierra del Fuego</span>
+  </div>
+</footer>
+</body>
+</html>
